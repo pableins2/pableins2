@@ -20,7 +20,7 @@ Operating systems · theory of computation · machine learning
 
 ## Stack
 
-**Languages:** Python · Java · TypeScript · JavaScript · C · SQL
+**Languages:** Python · TypeScript · JavaScript · SQL
 **Frameworks and tools:** React · Django · Django REST Framework · PostgreSQL · Git · Railway
 
 ## Contact
